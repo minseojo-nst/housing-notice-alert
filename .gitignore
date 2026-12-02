@@ -1,0 +1,9 @@
+# 로컬(PC) 실행 결과
+state.json
+state.json.tmp
+report.html
+cache/
+logs/
+site/
+_preview.html
+node_modules/
