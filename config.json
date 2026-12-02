@@ -2,10 +2,9 @@
   "lh": {
     "proxyBaseUrl": "https://k-skill-proxy.nomadamas.org",
     "statuses": ["공고중", "접수중"],
-    "upperTypes": ["05", "06", "13"],
+    "upperTypes": ["05", "06", "13", "39"],
     "regions": ["서울특별시", "경기도", "인천광역시"],
-    "nationwideTitleRegions": ["서울", "경기", "인천"],
-    "requireYouthRow": true
+    "nationwideTitleRegions": ["서울", "경기", "인천"]
   },
   "sh": {
     "categories": ["임대", "분양"],
@@ -18,11 +17,10 @@
     "lookbackDays": 21
   },
   "filter": {
-    "includeRegex": ["청년.*매입\\s*임대|매입\\s*임대.*청년", "청년\\s*안심\\s*주택"],
-    "exclude": ["매입공고", "매도", "감정평가", "가정어린이집", "운영예정자", "상가", "자립준비청년", "고령자", "장애인", "일정 변경", "일정변경"],
-    "excludeUnlessYouth": ["신혼", "신생아", "한부모"]
+    "exclude": ["매입공고", "매도", "매각", "입찰", "감정평가", "가정어린이집", "운영예정자", "상가", "자립준비청년", "한부모", "다자녀", "고령자", "어르신", "장애인", "영구임대", "철거민", "공공실버", "마을정비형", "의료안심", "일정 변경", "일정변경"]
   },
   "notify": {
+    "personalIncludeRegex": ["청년.*매입\\s*임대|매입\\s*임대.*청년", "청년\\s*안심\\s*주택"],
     "maxIndividualToasts": 3,
     "reminderDaysBeforeDeadline": [2, 0],
     "remindOnApplyStart": true

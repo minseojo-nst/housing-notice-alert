@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// LH·SH·서울시 청년안심주택 청년 주택 모집 공고 알림 (Windows 토스트)
+// LH·SH·서울시 청년안심주택 공공주택 모집 공고 수집 + 개인 알림(Windows 토스트)
+// 사이트에는 청년·신혼·일반 공고를 모두 싣고, 토스트는 notify.personalIncludeRegex에 맞는 공고만 띄움
 // 사용: node check.js [--dry-run] [--test-toast]
 //   --dry-run    조회·필터·보강 결과 출력 + report.html 갱신, 알림·상태 저장 안 함
 //   --test-toast 알림 표시 시험 1건
@@ -173,11 +174,24 @@ function pdfRentSnippet(pdfPath) {
     .join("\n")
     .replace(/\n{3,}/g, "\n\n")
 }
-async function attachRentSnippet(detail, pdfUrl, dir) {
+// LH는 목록 API에 접수 시작일이 없어 공고문 앞쪽 글에서 「청약신청 일정 12.1(화) ~ 12.3(목)」 같은 구간을 찾음
+function pdfPeriod(pdfPath, refDate) {
+  try {
+    const exe = fs.existsSync(CONFIG.enrich.pdftotext) ? CONFIG.enrich.pdftotext : "pdftotext"
+    const text = execFileSync(exe, ["-enc", "UTF-8", "-l", "8", pdfPath, "-"], { windowsHide: true, maxBuffer: 50 * 1024 * 1024, timeout: 60000, stdio: ["ignore", "pipe", "ignore"] })
+      .toString("utf8")
+      .replace(/\s+/g, " ")
+    return parsePeriod(text, refDate)
+  } catch {
+    return null
+  }
+}
+async function attachRentSnippet(detail, pdfUrl, dir, refDate) {
   if (!pdfUrl) return
   try {
     const pdf = await download(pdfUrl, path.join(dir, "notice.pdf"))
     detail.rentSnippet = pdfRentSnippet(pdf)
+    if (refDate) detail.pdfPeriod = pdfPeriod(pdf, refDate)
     await attachRentImage(detail, pdf)
   } catch (e) {
     log(`공고문 발췌 실패 ${pdfUrl}: ${e.message}`)
@@ -195,6 +209,9 @@ async function ensureAssets(it) {
   }
   const pdfUrl = d.noticePdf || it.socoPdf
   const pdf = path.join(CACHE_DIR, safeId(it.id), "notice.pdf")
+  if (it.source === "LH" && d.pdfPeriod === undefined && pdfUrl) {
+    await download(pdfUrl, pdf).then(() => (d.pdfPeriod = pdfPeriod(pdf, it.posted)), (e) => log(`공고문 재다운로드 실패 ${it.id}: ${e.message}`))
+  }
   const needImage = d.rentImage === undefined || (d.rentImage && !fs.existsSync(path.join(ROOT, d.rentImage)))
   if (!needImage || !pdfUrl) return
   try {
@@ -219,11 +236,41 @@ async function attachRentImage(detail, pdfPath) {
 }
 
 // ---------- 필터 ----------
-function titleOk(text, { requireInclude = true } = {}) {
-  const f = CONFIG.filter
-  if (f.exclude.some((k) => text.includes(k))) return false
-  if (f.excludeUnlessYouth.some((k) => text.includes(k)) && !text.includes("청년")) return false
-  return !requireInclude || f.includeRegex.some((re) => new RegExp(re).test(text))
+// 수집 대상: 모집 공고 중 고령자·장애인·영구임대 등 사내 독자와 무관한 공고와 매입·매각·상가 공고 제외
+function collectOk(text) {
+  return !CONFIG.filter.exclude.some((k) => text.includes(k))
+}
+// 개인 알림 대상 (미혼 청년: 청년 매입임대·청년안심주택)
+function personalOk(it) {
+  return it.source === "청년안심" || CONFIG.notify.personalIncludeRegex.some((re) => new RegExp(re).test(it.title))
+}
+
+// 대상(청년·신혼·일반)과 주택 유형 분류 — 페이지 필터용
+const KINDS = [
+  ["청년안심주택", /청년\s*안심\s*주택/],
+  ["신혼희망타운", /신혼\s*희망/],
+  ["매입임대", /매입\s*임대/],
+  ["전세임대", /전세\s*임대|든든\s*전세/],
+  ["행복주택", /행복\s*주택/],
+  ["장기전세", /장기\s*전세|미리내/],
+  ["공공분양", /분양/],
+  ["국민·공공임대", /국민\s*임대|통합\s*공공|공공\s*임대/],
+  ["장기안심주택", /장기\s*안심/],
+  ["사회주택", /사회\s*주택/],
+]
+function classify(it) {
+  const rows = ((it.detail && it.detail.rows) || []).map((r) => r.label).join(" ")
+  const text = `${it.title} ${it.meta || ""} ${rows}`
+  const kind = it.source === "청년안심" ? "청년안심주택" : (KINDS.find(([, re]) => re.test(it.title + " " + (it.meta || ""))) || ["기타"])[0]
+  const aud = new Set()
+  if (it.source === "청년안심" || /청년|대학생|사회초년|창업지원|기숙사/.test(text)) aud.add("청년")
+  if (/신혼|신생아|예비부부|혼인/.test(text)) aud.add("신혼")
+  // 청년안심주택(역세권 청년주택)과 행복주택은 청년·신혼부부 공급이 기본
+  if (it.source === "청년안심" || (kind === "행복주택" && !rows)) ["청년", "신혼"].forEach((a) => aud.add(a))
+  const general = /일반|분양|국민\s*임대|장기\s*전세|통합\s*공공|장기\s*안심|사회\s*주택|든든|미리내|공공\s*임대/.test(text)
+  if ((it.source !== "청년안심" && general) || !aud.size) aud.add("일반")
+  it.kind = kind
+  it.aud = ["청년", "신혼", "일반"].filter((a) => aud.has(a))
 }
 function lhRegionOk(item) {
   const c = CONFIG.lh
@@ -251,15 +298,17 @@ async function fetchLh() {
   for (const it of byId.values()) {
     if (!c.upperTypes.includes(it.upp_ais_tp_cd)) continue
     if (!lhRegionOk(it)) continue
-    if (!titleOk(`${it.pan_nm} ${it.ais_tp_cd_nm || ""}`)) continue
+    if (!collectOk(`${it.pan_nm} ${it.ais_tp_cd_nm || ""}`)) continue
     out.push({
       id: "LH:" + it.pan_id,
       source: "LH",
       title: it.pan_nm,
       url: it.detail_url,
       meta: [it.cnp_cd_nm, it.ais_tp_cd_nm, it.pan_ss].filter(Boolean).join(" · "),
+      region: (((it.pan_nm || "").match(/\[([^\]]*(?:지역본부|경기북부|경기남부))\]/) || [])[1] || it.cnp_cd_nm || "").replace(/지역본부|특별시|광역시|도$/g, "").trim() || null,
       posted: normDate(it.raw && it.raw.PAN_NT_ST_DT) || normDate(it.pan_dt),
       deadline: normDate(it.clsg_dt),
+      lhStatus: it.pan_ss,
     })
   }
   return out
@@ -279,7 +328,6 @@ async function enrichLh(item) {
     }
   }
   detail.youthRows = detail.rows.filter((r) => /청년/.test(r.label) && !/자립준비/.test(r.label))
-  if (CONFIG.lh.requireYouthRow && detail.rows.length && !detail.youthRows.length) detail.noYouthSupply = true
 
   detail.files = [...html.matchAll(/fileDownLoad\('(\d+)'\);">([^<]+)/g)].map((m) => ({
     name: m[2].trim(),
@@ -290,7 +338,6 @@ async function enrichLh(item) {
   detail.noticePdf = (pdfs.find((f) => /공고/.test(f.name) && !isPamphlet(f)) || pdfs.find((f) => !isPamphlet(f)) || {}).url || null
   detail.pamphlets = pdfs.filter(isPamphlet)
 
-  if (detail.noYouthSupply) return detail
   const dir = path.join(CACHE_DIR, safeId(item.id))
   const fm = html.match(/^\s*var wrtancFloorplan = JSON\.parse\('([\s\S]*?)'\);/m)
   if (fm) {
@@ -298,8 +345,9 @@ async function enrichLh(item) {
     try {
       plans = JSON.parse(fm[1]).flat()
     } catch {}
-    const want = detail.youthRows.length ? detail.youthRows.map((r) => r.label) : detail.rows.map((r) => r.label)
+    const want = [...new Set([...detail.youthRows, ...detail.rows].map((r) => r.label))]
     const seenSn = new Set()
+    plans.sort((a, b) => want.indexOf(a.htyNna) - want.indexOf(b.htyNna))
     for (const p of plans) {
       if (!want.includes(p.htyNna) || !p.cmnAhflSn || seenSn.has(p.cmnAhflSn)) continue
       if (detail.floorplans.length >= CONFIG.enrich.maxFloorplansPerNotice) break
@@ -313,7 +361,7 @@ async function enrichLh(item) {
       }
     }
   }
-  await attachRentSnippet(detail, detail.noticePdf, dir)
+  await attachRentSnippet(detail, detail.noticePdf, dir, item.posted)
   return detail
 }
 
@@ -332,7 +380,7 @@ async function fetchSh() {
           continue
         }
         if (it.status !== "open") continue // 모집 공고만 (발표·결과·안내 제외)
-        if (!titleOk(it.title)) continue
+        if (!collectOk(it.title)) continue
         out.push({
           id: "SH:" + it.seq,
           source: "SH",
@@ -396,7 +444,7 @@ async function fetchSoco() {
         stop = true
         continue
       }
-      if (!titleOk(x.nttSj || "", { requireInclude: false })) continue
+      if (!collectOk(x.nttSj || "")) continue
       if (/당첨|발표|결과|계약\s*안내/.test(x.nttSj || "")) continue
       // 청약 기간이 짧아(3~5일) 청약신청일이 10일 넘게 지난 공고는 상세 보강 없이 제외
       if (x.optn4 && daysBetween(normDate(x.optn4), today) > 10) continue
@@ -549,7 +597,8 @@ async function main() {
 
   // 상세 보강 (공고당 1회, 결과는 state.details에 보관)
   for (const it of results) {
-    if (!state.details[it.id]) {
+    // noYouthSupply: 청년 전용으로 모으던 때 주택형 표만 보고 건너뛴 공고 → 다시 보강
+    if (!state.details[it.id] || state.details[it.id].noYouthSupply) {
       try {
         state.details[it.id] = { ...(await ENRICH[it.source](it)), at: today }
         await sleep(400)
@@ -563,8 +612,20 @@ async function main() {
       it.applyStart = it.applyStart || it.detail.period.start
       if (!it.deadline && it.detail.period.end) it.deadline = it.detail.period.end
     }
+    // LH: 마감일은 API 값이 기준, 시작일은 공고문에서 찾은 날이 게시일~마감일 사이일 때만 씀
+    if (it.source === "LH" && it.deadline) {
+      const p = it.detail && it.detail.pdfPeriod
+      const ok = p && p.start <= it.deadline && (!it.posted || p.start >= it.posted)
+      it.applyStart = ok ? p.start : it.lhStatus === "접수중" ? it.posted : null
+      it.startUnknown = !it.applyStart
+    }
   }
-  const items = results.filter((it) => !(it.detail && it.detail.noYouthSupply)).filter((it) => !(it.deadline && it.deadline < today))
+  const items = results.filter((it) => !(it.deadline && it.deadline < today))
+  items.forEach(classify)
+  // 수집 범위를 바꾼 뒤 처음 실행하면 새로 잡힌 공고는 「새 공고」 표시·알림 없이 기록만 함
+  const SCOPE = 2
+  const scopeChanged = state.scope !== SCOPE
+  state.scope = SCOPE
 
   const newItems = items.filter((it) => !state.seen[it.id])
   const newIds = new Set(newItems.map((it) => it.id))
@@ -572,13 +633,14 @@ async function main() {
 
   // 출처별 첫 수집은 조용히 기록만 하고 요약 알림 1회
   const seeding = SOURCES.filter((s) => okSources.has(s) && !state.initialized[s])
-  const toNotify = newItems.filter((it) => !seeding.includes(it.source))
+  const fresh = newItems.filter((it) => !seeding.includes(it.source) && !scopeChanged)
+  const toNotify = fresh.filter(personalOk)
   for (const s of seeding) state.initialized[s] = true
 
   // 접수 시작·마감 임박 알림
   const reminders = []
   for (const it of items) {
-    if (newIds.has(it.id)) continue
+    if (newIds.has(it.id) || !personalOk(it)) continue
     const done = state.reminded[it.id] || []
     const push = (key, label) => {
       if (done.includes(key)) return
@@ -594,10 +656,10 @@ async function main() {
   }
 
   // 「새 공고」 표시는 첫 수집(시딩)분 제외
-  writeReport(items, new Set(toNotify.map((it) => it.id)), today, errors)
+  writeReport(items, new Set(fresh.map((it) => it.id)), today, errors)
 
   for (const s of seeding) {
-    const n = items.filter((x) => x.source === s).length
+    const n = items.filter((x) => x.source === s && personalOk(x)).length
     showToast({ header: `${s} 공고 알림 시작`, title: `현재 모집 중 ${n}건`, body: "이후 새 공고만 알림", tag: "seed-" + s })
   }
   const max = CONFIG.notify.maxIndividualToasts
@@ -646,9 +708,7 @@ async function main() {
 
   log(`완료: 모집 ${items.length} · 신규 ${newItems.length}(알림 ${toNotify.length}) · 일정 알림 ${reminders.length}${seeding.length ? " · 첫 수집 " + seeding.join(",") : ""}${errors.length ? " · 오류 " + errors.length : ""}`)
   if (DRY_RUN) {
-    for (const it of items) console.log(`${newIds.has(it.id) ? "NEW" : "   "} ${it.source} ${scheduleLine(it, today)} | ${it.title} | ${supplyLine(it)}${it.detail && it.detail.rentSnippet ? " | 임대조건 발췌O" : ""}`)
-    const dropped = results.filter((it) => it.detail && it.detail.noYouthSupply)
-    for (const it of dropped) console.log(`DROP(청년 주택형 없음) ${it.title}`)
+    for (const it of items) console.log(`${newIds.has(it.id) ? "NEW" : "   "} ${personalOk(it) ? "★" : " "} ${it.source} [${it.kind}/${it.aud.join(",")}] ${scheduleLine(it, today)} | ${it.title} | ${supplyLine(it)}${it.detail && it.detail.rentSnippet ? " | 임대조건 발췌O" : ""}`)
     return
   }
   saveState(state)
