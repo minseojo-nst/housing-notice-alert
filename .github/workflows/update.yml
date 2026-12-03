@@ -1,11 +1,12 @@
 name: update
 
-# 하루 세 번(한국 시간 09:00·12:30·18:00) 공고를 모아 GitHub Pages에 올림
+# 하루 세 번(한국 시간 08:47·12:17·17:47) 공고를 모아 GitHub Pages에 올림
+# 정각은 GitHub 예약 실행이 몰려 밀리거나 빠지기 쉬워 피함. 빠지면 PC 작업 스케줄러(tools/kick-ci.js)가 대신 요청함
 on:
   schedule:
-    - cron: "0 0 * * *"
-    - cron: "30 3 * * *"
-    - cron: "0 9 * * *"
+    - cron: "47 23 * * *"
+    - cron: "17 3 * * *"
+    - cron: "47 8 * * *"
   workflow_dispatch:
 
 permissions:

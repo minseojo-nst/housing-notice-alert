@@ -25,6 +25,12 @@
     "reminderDaysBeforeDeadline": [2, 0],
     "remindOnApplyStart": true
   },
+  "ci": {
+    "repo": "minseojo-nst/housing-notice-alert",
+    "workflow": "update.yml",
+    "account": "minseojo-nst",
+    "staleHours": 4
+  },
   "enrich": {
     "pdftotext": "C:\\Program Files\\Git\\mingw64\\bin\\pdftotext.exe",
     "maxFloorplansPerNotice": 4

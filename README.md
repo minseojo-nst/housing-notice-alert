@@ -54,7 +54,8 @@ LH(수도권)·SH·서울시 청년안심주택의 공공주택 **모집 공고*
 
 ## 공개 사이트 (GitHub Pages)
 
-- `.github/workflows/update.yml` — GitHub 가상 서버에서 하루 3회(09:00·12:30·18:00 KST, GitHub 사정으로 수십 분 늦을 수 있음) `check.js` 실행 → `tools/build-site.js`로 `site/` 생성 → Pages 배포
+- `.github/workflows/update.yml` — GitHub 가상 서버에서 하루 3회(08:47·12:17·17:47 KST, 정각 혼잡 회피. GitHub 사정으로 늦거나 빠질 수 있음) `check.js` 실행 → `tools/build-site.js`로 `site/` 생성 → Pages 배포
 - 이미 본 공고·상세 기록은 `data/state.json`으로 저장소에 커밋됨 (PC의 `state.json`과 별개)
 - 수동 실행: Actions 탭 → update → Run workflow
 - 임대조건 표 이미지: `tools/rent-image.js`가 헤드리스 브라우저(Edge·Chrome)와 pdf.js(cdnjs)로 공고문 해당 쪽을 그려 표 영역만 잘라 냄
+- 예약 실행 보완: PC에서 `check.js`가 끝나면 `tools/kick-ci.js`가 최근 4시간 안에 사이트 실행 기록이 없을 때 `gh workflow run`으로 갱신을 요청함 (`config.json`의 `ci`, gh 로그인 계정 토큰 사용)

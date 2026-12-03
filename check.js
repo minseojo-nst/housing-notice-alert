@@ -712,6 +712,14 @@ async function main() {
     return
   }
   saveState(state)
+  // PC 실행일 때만: GitHub 예약 실행이 빠졌으면 사이트 갱신을 대신 요청
+  if (!process.env.CI) {
+    try {
+      require("./tools/kick-ci").kickCi(CONFIG.ci, log)
+    } catch (e) {
+      log(`사이트 갱신 요청 실패: ${String(e.message).split("\n")[0]}`)
+    }
+  }
 }
 
 if (require.main === module) {

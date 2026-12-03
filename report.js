@@ -196,8 +196,8 @@ ${rent}
 function nextRun(now) {
   const kst = new Date(now.getTime() + 9 * 3600000)
   const hm = kst.getUTCHours() * 60 + kst.getUTCMinutes()
-  const slot = [540, 750, 1080].find((t) => t > hm)
-  return slot ? `${String(Math.floor(slot / 60)).padStart(2, "0")}:${String(slot % 60).padStart(2, "0")}` : "내일 09:00"
+  const slot = [527, 737, 1067].find((t) => t > hm)
+  return slot ? `${String(Math.floor(slot / 60)).padStart(2, "0")}:${String(slot % 60).padStart(2, "0")}` : "내일 08:47"
 }
 
 function writeReport(file, items, newIds, today, errors, updatedAt) {
