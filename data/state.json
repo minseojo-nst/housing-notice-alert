@@ -209,6 +209,16 @@
       "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
       "firstSeen": "2026-12-04"
+    },
+    "LH:0000061222": {
+      "title": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "firstSeen": "2026-12-04"
+    },
+    "LH:0000061221": {
+      "title": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "firstSeen": "2026-12-04"
     }
   },
   "reminded": {
@@ -2137,6 +2147,134 @@
       "rentImage": "cache/LH_2015122300021166/rent.png",
       "rentPage": 2,
       "at": "2026-12-04"
+    },
+    "LH:0000061222": {
+      "rows": [
+        {
+          "label": "59.0000A",
+          "area": 59.97,
+          "units": 193
+        },
+        {
+          "label": "59.0000B",
+          "area": 59.92,
+          "units": 73
+        },
+        {
+          "label": "74.0000A",
+          "area": 74.9,
+          "units": 38
+        },
+        {
+          "label": "84.0000A",
+          "area": 84.97,
+          "units": 50
+        }
+      ],
+      "floorplans": [],
+      "files": [
+        {
+          "name": "(261204)의정부법조타운S1블록공고문.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779178"
+        },
+        {
+          "name": "(261204)의정부법조타운S1블록공고문.pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779174"
+        },
+        {
+          "name": "(261204)의정부법조타운S1블록팸플릿.pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779181"
+        },
+        {
+          "name": "1.위임장.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779185"
+        },
+        {
+          "name": "2.개인정보수집이용및제3자제공동의서.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779189"
+        },
+        {
+          "name": "3.주택취득자금조달및입주계획서.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779190"
+        }
+      ],
+      "youthRows": [],
+      "noticePdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779174",
+      "pamphlets": [
+        {
+          "name": "(261204)의정부법조타운S1블록팸플릿.pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779181"
+        }
+      ],
+      "rentSnippet": null,
+      "pdfPeriod": null,
+      "rentImage": null,
+      "rentPage": null,
+      "at": "2026-12-04"
+    },
+    "LH:0000061221": {
+      "rows": [
+        {
+          "label": "59.0000A",
+          "area": 59.97,
+          "units": 269
+        },
+        {
+          "label": "59.0000B",
+          "area": 59.92,
+          "units": 143
+        },
+        {
+          "label": "81.0000A",
+          "area": 81.85,
+          "units": 86
+        },
+        {
+          "label": "81.0000B",
+          "area": 81.88,
+          "units": 46
+        }
+      ],
+      "floorplans": [],
+      "files": [
+        {
+          "name": "(261204)의정부법조타운S3블록입주자모집공고문.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778272"
+        },
+        {
+          "name": "(261204)의정부법조타운S3블록입주자모집공고문.pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778277"
+        },
+        {
+          "name": "(261204)의정부법조타운S3블록팜플렛.pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778281"
+        },
+        {
+          "name": "1.위임장.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778300"
+        },
+        {
+          "name": "2.개인정보수집이용및제3자제공동의서.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778302"
+        },
+        {
+          "name": "3.주택취득자금조달및입주계획서.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778876"
+        }
+      ],
+      "youthRows": [],
+      "noticePdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778277",
+      "pamphlets": [
+        {
+          "name": "(261204)의정부법조타운S3블록팜플렛.pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778281"
+        }
+      ],
+      "rentSnippet": null,
+      "pdfPeriod": null,
+      "rentImage": null,
+      "rentPage": null,
+      "at": "2026-12-04"
     }
   },
   "initialized": {
@@ -2144,6 +2282,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-04T06:56:15.374Z",
+  "lastRun": "2026-12-04T11:43:25.453Z",
   "scope": 2
 }
