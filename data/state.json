@@ -219,6 +219,11 @@
       "title": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "firstSeen": "2026-12-04"
+    },
+    "SH:314237": {
+      "title": "마곡 이음스테이(도전숙) 입주자 모집 공고",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314237",
+      "firstSeen": "2026-12-07"
     }
   },
   "reminded": {
@@ -2317,6 +2322,43 @@
       "rentImage": null,
       "rentPage": null,
       "at": "2026-12-04"
+    },
+    "SH:314237": {
+      "period": {
+        "start": "2026-12-07",
+        "end": "2026-12-18"
+      },
+      "summary": [
+        "공급호수: 신규공급 97호, 예비입주자 97명",
+        "신청자격: 무주택 미혼 청년(19~39세, 자세한 사항은 공고문 참조)"
+      ],
+      "files": [
+        {
+          "name": "마곡 도전숙 입주자 모집 공고문(20261207).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314237&data_tp=A&file_seq=1"
+        },
+        {
+          "name": "[붙임1] 입주신청서(서식).hwpx",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314237&data_tp=A&file_seq=2"
+        },
+        {
+          "name": "[붙임2] 개인정보수집ㆍ이용및 제3자 제공동의서(서식).hwp",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314237&data_tp=A&file_seq=3"
+        },
+        {
+          "name": "[붙임3] 금융정보 등(금융ㆍ신용ㆍ보험정보) 제공 동의서(서식).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314237&data_tp=A&file_seq=4"
+        },
+        {
+          "name": "[붙임4] 사업계획서(서식).hwpx",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314237&data_tp=A&file_seq=5"
+        },
+        {
+          "name": "[붙임5] 마곡지구 전략산업 업종 및 신산업 창업 분야.hwpx",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314237&data_tp=A&file_seq=6"
+        }
+      ],
+      "at": "2026-12-07"
     }
   },
   "initialized": {
@@ -2324,6 +2366,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-06T17:29:46.324Z",
+  "lastRun": "2026-12-07T00:02:43.723Z",
   "scope": 2
 }
