@@ -244,7 +244,8 @@
       "end-0"
     ],
     "SOCO:6923": [
-      "start-0"
+      "start-0",
+      "end-2"
     ],
     "SOCO:6833": [
       "end-2",
@@ -253,19 +254,23 @@
     ],
     "SOCO:6926": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6925": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6924": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6922": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6929": [
       "end-2",
@@ -280,6 +285,10 @@
       "start-0"
     ],
     "SOCO:6920": [
+      "end-2",
+      "start-0"
+    ],
+    "SOCO:6886": [
       "end-2",
       "start-0"
     ]
@@ -2508,6 +2517,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-07T13:34:44.012Z",
+  "lastRun": "2026-12-07T22:12:35.583Z",
   "scope": 2
 }
