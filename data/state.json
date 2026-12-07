@@ -224,6 +224,11 @@
       "title": "마곡 이음스테이(도전숙) 입주자 모집 공고",
       "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314237",
       "firstSeen": "2026-12-07"
+    },
+    "LH:2015122300021172": {
+      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "firstSeen": "2026-12-07"
     }
   },
   "reminded": {
@@ -2359,6 +2364,143 @@
         }
       ],
       "at": "2026-12-07"
+    },
+    "LH:2015122300021172": {
+      "rows": [
+        {
+          "label": "16 대학생/청년",
+          "area": 16.98,
+          "units": 70
+        },
+        {
+          "label": "26A 대학생/청년",
+          "area": 26.77,
+          "units": 40
+        },
+        {
+          "label": "36A 신혼부부·한부모가족",
+          "area": 36.96,
+          "units": 20
+        },
+        {
+          "label": "36A 청년",
+          "area": 36.96,
+          "units": 35
+        },
+        {
+          "label": "44 신혼부부·한부모가족",
+          "area": 44.98,
+          "units": 120
+        },
+        {
+          "label": "16형 대학생 사회초년생",
+          "area": 16.75,
+          "units": 30
+        },
+        {
+          "label": "36형 신혼부부",
+          "area": 36.14,
+          "units": 60
+        },
+        {
+          "label": "44(신혼부부·한부모가족)",
+          "area": 44.41,
+          "units": 10
+        },
+        {
+          "label": "16A 청년",
+          "area": 16.34,
+          "units": 10
+        },
+        {
+          "label": "36A 신혼부부",
+          "area": 36.79,
+          "units": 20
+        },
+        {
+          "label": "26A(대학생,청년)",
+          "area": 26.95,
+          "units": 5
+        }
+      ],
+      "floorplans": [
+        {
+          "label": "16 대학생/청년",
+          "file": "cache/LH_2015122300021172/fp-44645167.jpg",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645167"
+        },
+        {
+          "label": "26A 대학생/청년",
+          "file": "cache/LH_2015122300021172/fp-44645169.jpg",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645169"
+        },
+        {
+          "label": "36A 청년",
+          "file": "cache/LH_2015122300021172/fp-44645173.jpg",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645173"
+        },
+        {
+          "label": "16A 청년",
+          "file": "cache/LH_2015122300021172/fp-31659380.jpg",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=31659380"
+        }
+      ],
+      "files": [
+        {
+          "name": "붙임_부천시행복주택예비자모집공고(20261207).hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791410"
+        },
+        {
+          "name": "붙임_부천시행복주택예비자모집공고(20261207).pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791421"
+        },
+        {
+          "name": "[양식1]공통제출서류(예비자중복선정,개인정보수집,자산보유,금융정보)_전원필수제출.hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791439"
+        },
+        {
+          "name": "[양식2]추가제출서류(예비신혼부부_신청시).hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791445"
+        },
+        {
+          "name": "[양식3]위임장(현장대리인_신청시).hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791448"
+        }
+      ],
+      "youthRows": [
+        {
+          "label": "16 대학생/청년",
+          "area": 16.98,
+          "units": 70
+        },
+        {
+          "label": "26A 대학생/청년",
+          "area": 26.77,
+          "units": 40
+        },
+        {
+          "label": "36A 청년",
+          "area": 36.96,
+          "units": 35
+        },
+        {
+          "label": "16A 청년",
+          "area": 16.34,
+          "units": 10
+        },
+        {
+          "label": "26A(대학생,청년)",
+          "area": 26.95,
+          "units": 5
+        }
+      ],
+      "noticePdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791421",
+      "pamphlets": [],
+      "rentSnippet": "• 상기 공급일정은 추후 변동될 수 있음을 인지하여 주시기 바랍니다.\n\n 2. 임대대상 및 임대조건\n\n■ 부천옥길 행복주택 : 경기도 부천시 소사구 양지로 151(옥길동 786) / 벽식 구조, 지역난방\n                                                   세대 당 계약면적(㎡)                          임대조건\n                                                                                                                            최대전환시             최소\n                      현재 예비자                                                                                    전환\n                                                           그 밖의                                                              임대조건              ·\n                   현재                                                            임대보증금(천원)                      가능\n공급        공급          대기 모집 주택                             공용면적                                       월                                       최대\n                   공가                                                                                          보증금\n형별        대상          중인 호수 유형 주거                 주거\n                                                                        합계                          임대료        한도액         임대         월\n                                                                                                                                              거주\n                    호          전용                 공용     기타                                                                                   기간\n                      예비자 (90)                                  주차장              계    계약금 잔금         (원)       (천원)       보증금       임대료\n                                                         공용                                                                                   (년)\n                                                                                                                          (천원)       (원)\n\n                                                                                                              (+)10,000   36,856    61,900\n\n       대학생 계층                                                                  26,856 1,342 25,514 111,900\n                                                                                                              (-)22,000   4,856     176,060\n\n 16                 5    10     30   16A 16.75 8.9601 2.5805 5.6419 33.9325                                                                   10\n                                                                                                              (+)11,000   39,436    63,480\n\n        청년 계층                                                                  28,436 1,421 27,015 118,480\n                                                                                                              (-)23,000   5,436     185,560\n\n                                     36A                                                                      (+)34,000 103,624     120,100\n         신혼부부·                                                                                                                                10\n 36                 13    4     60         36.14 19.3324 5.5679 12.1731 73.2134 69,624 3,481 66,143 290,100                                    ·\n        한부모가족                                                                                                                                 14\n                                     36B                                                                      (-)58,000   11,624    459,260\n\f■ 부천상동 행복주택 : 경기도 부천시 원미구 부일로 232(상동 463-2) / 철근콘크리트 구조, 지역난방\n                                              세대 당 계약면적(㎡)                            임대조건\n                                                                                                                          최대전환시            최소\n                     현재 예비자                                                                                  전환\n                                                       그 밖의                                                                                 ·\n                  현재                                                          임대보증금(천원)                      가능            임대조건\n공급         공급        대기 모집 주택                          공용면적                                        월                                       최대\n                  공가                                                                                        보증금\n형별         대상        중인 호수 유형 주거             주거\n                                                                    합계                           임대료        한도액          임대        월\n                                                                                                                                           거주\n                   호           전용            공용      기타                                                                                    기간\n                     예비자 (285)                             주차장                계    계약금 잔금         (원)       (천원)        보증금      임대료\n                                                     공용                                                                                    (년)\n                                                                                                                        (천원)      (원)\n\n                                                                                                           (+)20,000    61,408   72,530\n      대학생 계층                                                                 41,408 2,070 39,338 172,530",
+      "pdfPeriod": null,
+      "rentImage": "cache/LH_2015122300021172/rent.png",
+      "rentPage": 2,
+      "at": "2026-12-07"
     }
   },
   "initialized": {
@@ -2366,6 +2508,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-07T00:02:43.723Z",
+  "lastRun": "2026-12-07T04:41:33.621Z",
   "scope": 2
 }
