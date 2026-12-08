@@ -279,19 +279,23 @@
     ],
     "SOCO:6929": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6927": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6921": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6920": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6886": [
       "end-2",
@@ -2544,6 +2548,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-08T14:33:26.860Z",
+  "lastRun": "2026-12-08T20:55:11.577Z",
   "scope": 2
 }
