@@ -234,6 +234,11 @@
       "title": "[민간임대] 교대역 도무스서초 최초모집공고",
       "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6930&menuNo=400008",
       "firstSeen": "2026-12-08"
+    },
+    "SH:314619": {
+      "title": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314619",
+      "firstSeen": "2026-12-09"
     }
   },
   "reminded": {
@@ -2541,6 +2546,28 @@
       "rentImage": "cache/SOCO_6930/rent.png",
       "rentPage": 8,
       "at": "2026-12-08"
+    },
+    "SH:314619": {
+      "period": {
+        "start": "2026-12-09",
+        "end": "2026-12-15"
+      },
+      "summary": [
+        "사회주택 소재지: 서울시 종로구 옥인동 47-334 외 2필지",
+        "모집호수: 총 2호",
+        "신청자격: 모집공고일 현재 서울특별시에 거주하는 무주택자로 소득기준 / 자산기준 / 자동차가액 기준을 모두 충족하는 자 (상세기준은 첨부 '입주자 모집공고문' 참조)"
+      ],
+      "files": [
+        {
+          "name": "옥류서원 입주자모집공고문.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314619&data_tp=A&file_seq=3"
+        },
+        {
+          "name": "[별지1~3] 옥류서원 입주신청서양식 (261209).docx",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314619&data_tp=A&file_seq=4"
+        }
+      ],
+      "at": "2026-12-09"
     }
   },
   "initialized": {
@@ -2548,6 +2575,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-08T20:55:11.577Z",
+  "lastRun": "2026-12-09T03:32:00.224Z",
   "scope": 2
 }
