@@ -269,6 +269,11 @@
       "title": "[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
       "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314674",
       "firstSeen": "2026-12-14"
+    },
+    "SH:314821": {
+      "title": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314821",
+      "firstSeen": "2026-12-14"
     }
   },
   "reminded": {
@@ -361,7 +366,7 @@
     ]
   },
   "failStreak": {
-    "LH": 23,
+    "LH": 24,
     "SH": 0,
     "청년안심": 0
   },
@@ -2741,6 +2746,32 @@
         }
       ],
       "at": "2026-12-14"
+    },
+    "SH:314821": {
+      "period": {
+        "start": "2026-12-21",
+        "end": "2027-01-04"
+      },
+      "summary": [
+        "공급호수 : 2개소 4세대",
+        "단지 및 공급호수 등 자세한 사항은 공고문을 확인하여 주시기 바랍니다.",
+        "신청자격 : (예비)신혼부부 또는 6세이하 자녀를 둔 한부모가족"
+      ],
+      "files": [
+        {
+          "name": "1_ 동작구 신혼부부 맞품형 공공주택 입주자 모집공고_최적화.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314821&data_tp=A&file_seq=1"
+        },
+        {
+          "name": "2_ 제출서류 양식.hwpx",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314821&data_tp=A&file_seq=2"
+        },
+        {
+          "name": "3_ 평면도.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314821&data_tp=A&file_seq=3"
+        }
+      ],
+      "at": "2026-12-14"
     }
   },
   "initialized": {
@@ -2748,6 +2779,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-14T00:11:19.238Z",
+  "lastRun": "2026-12-14T09:02:06.254Z",
   "scope": 2
 }
