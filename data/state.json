@@ -264,6 +264,11 @@
       "title": "[민간임대] 마장역 한영스테이 추가모집공고",
       "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6931&menuNo=400008",
       "firstSeen": "2026-12-10"
+    },
+    "SH:314674": {
+      "title": "[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314674",
+      "firstSeen": "2026-12-14"
     }
   },
   "reminded": {
@@ -356,7 +361,7 @@
     ]
   },
   "failStreak": {
-    "LH": 21,
+    "LH": 22,
     "SH": 0,
     "청년안심": 0
   },
@@ -2725,6 +2730,17 @@
       "rentImage": "cache/SOCO_6931/rent.png",
       "rentPage": 6,
       "at": "2026-12-10"
+    },
+    "SH:314674": {
+      "period": null,
+      "summary": [],
+      "files": [
+        {
+          "name": "[한지붕협동조합]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261214.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314674&data_tp=A&file_seq=1"
+        }
+      ],
+      "at": "2026-12-14"
     }
   },
   "initialized": {
@@ -2732,6 +2748,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-13T17:51:47.118Z",
+  "lastRun": "2026-12-14T00:01:57.139Z",
   "scope": 2
 }
