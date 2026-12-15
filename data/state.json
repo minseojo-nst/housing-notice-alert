@@ -274,6 +274,11 @@
       "title": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
       "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314821",
       "firstSeen": "2026-12-14"
+    },
+    "SH:314905": {
+      "title": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 백암복지재단)",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314905",
+      "firstSeen": "2026-12-15"
     }
   },
   "reminded": {
@@ -371,7 +376,7 @@
     ]
   },
   "failStreak": {
-    "LH": 26,
+    "LH": 27,
     "SH": 0,
     "청년안심": 0
   },
@@ -2777,6 +2782,25 @@
         }
       ],
       "at": "2026-12-14"
+    },
+    "SH:314905": {
+      "period": null,
+      "summary": [],
+      "files": [
+        {
+          "name": "[백암복지재단]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261215.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314905&data_tp=A&file_seq=1"
+        },
+        {
+          "name": "[붙임1] 백암복지재단 장학관(특화형 매입임대주택) 소개.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314905&data_tp=A&file_seq=2"
+        },
+        {
+          "name": "[붙임2] 백암복지재단 주거지원장학생 신청 서류.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314905&data_tp=A&file_seq=3"
+        }
+      ],
+      "at": "2026-12-15"
     }
   },
   "initialized": {
@@ -2784,6 +2808,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-14T19:25:16.197Z",
+  "lastRun": "2026-12-15T00:01:49.954Z",
   "scope": 2
 }
