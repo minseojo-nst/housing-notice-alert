@@ -334,6 +334,16 @@
       "title": "[민간임대] 연신내역 더스튜디오163 추가모집공고",
       "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6936&menuNo=400008",
       "firstSeen": "2026-12-17"
+    },
+    "SH:315155": {
+      "title": "제52차 장기전세주택 입주자 모집공고(2026.12.21. 공고)",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315155",
+      "firstSeen": "2026-12-21"
+    },
+    "SH:315160": {
+      "title": "제9차 장기전세주택2(미리내집) 입주자 모집 공고(2026. 12. 21.)",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315160",
+      "firstSeen": "2026-12-21"
     }
   },
   "reminded": {
@@ -482,7 +492,7 @@
     ]
   },
   "failStreak": {
-    "LH": 58,
+    "LH": 59,
     "SH": 0,
     "청년안심": 0
   },
@@ -3148,6 +3158,48 @@
       "rentImage": "cache/SOCO_6936/rent.png",
       "rentPage": 3,
       "at": "2026-12-17"
+    },
+    "SH:315155": {
+      "period": {
+        "start": "2027-01-14",
+        "end": "2027-01-15"
+      },
+      "summary": [
+        "공급호수 : 총 1,582 세대 ( 예비입주자 모집 포함 )",
+        "신청자격"
+      ],
+      "files": [
+        {
+          "name": "제52차 장기전세주택 입주자 모집공고(2026_12_21_).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315155&data_tp=A&file_seq=1"
+        },
+        {
+          "name": "제52차 장기전세주택 신규 공급주택 입주자 유의사항(개별)(최종).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315155&data_tp=A&file_seq=2"
+        }
+      ],
+      "at": "2026-12-21"
+    },
+    "SH:315160": {
+      "period": {
+        "start": "2027-01-04",
+        "end": "2027-01-06"
+      },
+      "summary": [
+        "공급호수 : 총 823세대(예비입주자 포함)",
+        "신청자격"
+      ],
+      "files": [
+        {
+          "name": "제9차 장기전세주택2(미리내집) 입주자 모집 공고문.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315160&data_tp=A&file_seq=3"
+        },
+        {
+          "name": "제9차 장기전세주택2(미리내집) 신규 공급주택 입주자 유의사항(일부 단지).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315160&data_tp=A&file_seq=4"
+        }
+      ],
+      "at": "2026-12-21"
     }
   },
   "initialized": {
@@ -3155,6 +3207,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-21T02:42:54.176Z",
+  "lastRun": "2026-12-21T09:02:06.481Z",
   "scope": 2
 }
