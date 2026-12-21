@@ -440,36 +440,49 @@
     ],
     "SOCO:6938": [
       "start-0",
-      "end-2"
+      "end-2",
+      "end-0"
     ],
     "SOCO:6937": [
       "start-0",
-      "end-2"
+      "end-2",
+      "end-0"
     ],
     "SOCO:6945": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6944": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6943": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6942": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6940": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6939": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6936": [
-      "end-2"
+      "end-2",
+      "start-0"
+    ],
+    "SOCO:6941": [
+      "end-2",
+      "start-0"
     ]
   },
   "failStreak": {
-    "LH": 56,
+    "LH": 57,
     "SH": 0,
     "청년안심": 0
   },
@@ -3142,6 +3155,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-20T14:53:37.655Z",
+  "lastRun": "2026-12-21T00:02:07.018Z",
   "scope": 2
 }
