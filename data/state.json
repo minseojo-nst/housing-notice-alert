@@ -344,6 +344,11 @@
       "title": "제9차 장기전세주택2(미리내집) 입주자 모집 공고(2026. 12. 21.)",
       "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315160",
       "firstSeen": "2026-12-21"
+    },
+    "SH:315316": {
+      "title": "2026년 3차 행복주택 입주자 모집공고(2026.12.23. 공고)",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315316",
+      "firstSeen": "2026-12-23"
     }
   },
   "reminded": {
@@ -500,7 +505,7 @@
     ]
   },
   "failStreak": {
-    "LH": 68,
+    "LH": 69,
     "SH": 0,
     "청년안심": 0
   },
@@ -3208,6 +3213,25 @@
         }
       ],
       "at": "2026-12-21"
+    },
+    "SH:315316": {
+      "period": null,
+      "summary": [
+        "공급호수 : 재공급 486 호 ( 예비입주자 모집 포함 )",
+        "단지 및 공급호수 등 자세한 사항은 공고문을 확인하여 주시기 바랍니다 .( 첨부 1)",
+        "신청자격 : 대학생 , 청년 , 신혼부부 , 고령자 , 주거급여수급자"
+      ],
+      "files": [
+        {
+          "name": "2026년 3차 행복주택 공고문(2026_12_23_ 공고).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315316&data_tp=A&file_seq=1"
+        },
+        {
+          "name": "위임장(행복주택).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315316&data_tp=A&file_seq=2"
+        }
+      ],
+      "at": "2026-12-23"
     }
   },
   "initialized": {
@@ -3215,6 +3239,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-23T03:41:21.155Z",
+  "lastRun": "2026-12-23T09:02:03.406Z",
   "scope": 2
 }
