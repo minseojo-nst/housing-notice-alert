@@ -394,6 +394,16 @@
       "title": "[민간임대] 천호역 천호한강청년주택 추가모집공고",
       "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6947&menuNo=400008",
       "firstSeen": "2026-12-24"
+    },
+    "SH:315392": {
+      "title": "[토지지원 사회주택]유니버설디자인하우스_창동 입주자 모집 공고",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315392",
+      "firstSeen": "2026-12-28"
+    },
+    "SH:315262": {
+      "title": "[토지지원 사회주택]유니버설디자인하우스_장안 입주자 모집 공고",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315262",
+      "firstSeen": "2026-12-28"
     }
   },
   "reminded": {
@@ -549,20 +559,36 @@
       "end-0"
     ],
     "SOCO:6954": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6951": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6950": [
-      "end-2"
+      "end-2",
+      "start-0"
     ],
     "SOCO:6948": [
-      "end-2"
+      "end-2",
+      "start-0"
+    ],
+    "SOCO:6953": [
+      "end-2",
+      "start-0"
+    ],
+    "SOCO:6949": [
+      "end-2",
+      "start-0"
+    ],
+    "SOCO:6947": [
+      "end-2",
+      "start-0"
     ]
   },
   "failStreak": {
-    "LH": 90,
+    "LH": 91,
     "SH": 0,
     "청년안심": 0
   },
@@ -3492,6 +3518,28 @@
       "rentImage": "cache/SOCO_6947/rent.png",
       "rentPage": 5,
       "at": "2026-12-24"
+    },
+    "SH:315392": {
+      "period": null,
+      "summary": [],
+      "files": [
+        {
+          "name": "01_창동 모집 공고_20261228.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315392&data_tp=A&file_seq=1"
+        }
+      ],
+      "at": "2026-12-28"
+    },
+    "SH:315262": {
+      "period": null,
+      "summary": [],
+      "files": [
+        {
+          "name": "01_[유니버설디자인하우스_장안] 입주자 모집공고문_26_12_28.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315262&data_tp=A&file_seq=1"
+        }
+      ],
+      "at": "2026-12-28"
     }
   },
   "initialized": {
@@ -3499,6 +3547,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-27T10:22:31.953Z",
+  "lastRun": "2026-12-27T15:42:04.711Z",
   "scope": 2
 }
