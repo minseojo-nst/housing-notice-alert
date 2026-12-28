@@ -575,19 +575,23 @@
     ],
     "SOCO:6954": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6951": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6950": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6948": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6953": [
       "end-2",
@@ -603,7 +607,7 @@
     ]
   },
   "failStreak": {
-    "LH": 95,
+    "LH": 96,
     "SH": 0,
     "청년안심": 0
   },
@@ -3632,6 +3636,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-28T11:38:00.827Z",
+  "lastRun": "2026-12-28T19:28:40.874Z",
   "scope": 2
 }
