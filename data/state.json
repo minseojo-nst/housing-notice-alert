@@ -404,6 +404,16 @@
       "title": "[토지지원 사회주택]유니버설디자인하우스_장안 입주자 모집 공고",
       "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315262",
       "firstSeen": "2026-12-28"
+    },
+    "SH:315688": {
+      "title": "2026년 3차 청년안심주택(공공임대) 입주자 모집공고",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315688",
+      "firstSeen": "2026-12-28"
+    },
+    "SH:315686": {
+      "title": "2026년 2차 청년 매입임대주택 입주자 모집공고(2026. 12. 28.)",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315686",
+      "firstSeen": "2026-12-28"
     }
   },
   "reminded": {
@@ -588,7 +598,7 @@
     ]
   },
   "failStreak": {
-    "LH": 93,
+    "LH": 94,
     "SH": 0,
     "청년안심": 0
   },
@@ -3540,6 +3550,54 @@
         }
       ],
       "at": "2026-12-28"
+    },
+    "SH:315688": {
+      "period": {
+        "start": "2027-01-25",
+        "end": "2027-01-27"
+      },
+      "summary": [
+        "공급호수 : 1,609세대 (신규공급 1,230세대, 재공급 379세대)",
+        "단지 및 공급호수 등 자세한 사항은 공고문을 확인하여 주시기 바랍니다.",
+        "신청자격 : 입주자모집공고일(2026.12.28.) 현재 19세 이상 39세 이하로서 무주택요건을 충족하고 계층별 소득, 총자산 요건을 충족하는 청년 및 신혼부부"
+      ],
+      "files": [
+        {
+          "name": "[첨부] 청년안심주택 신청 관련 부모 범위 기준(1).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315688&data_tp=A&file_seq=2"
+        },
+        {
+          "name": "2026년 3차 청년안심주택 공고문.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315688&data_tp=A&file_seq=3"
+        }
+      ],
+      "at": "2026-12-28"
+    },
+    "SH:315686": {
+      "period": {
+        "start": "2027-01-18",
+        "end": "2027-01-20"
+      },
+      "summary": [],
+      "files": [
+        {
+          "name": "1_ [모집공고문] 2026년 2차 청년 매입임대주택 입주자모집공고.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315686&data_tp=A&file_seq=1"
+        },
+        {
+          "name": "2_(주택목록)2026년 2차 청년매입임대주택 입주자 모집공고(26_12_28)-홈페이지공고용.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315686&data_tp=A&file_seq=2"
+        },
+        {
+          "name": "3_[첨부] 도면 및 사진(링크).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315686&data_tp=A&file_seq=3"
+        },
+        {
+          "name": "4_[첨부] 청년 매입임대주택 신청 관련 부모 범위 기준.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315686&data_tp=A&file_seq=4"
+        }
+      ],
+      "at": "2026-12-28"
     }
   },
   "initialized": {
@@ -3547,6 +3605,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-28T03:22:28.844Z",
+  "lastRun": "2026-12-28T09:01:59.467Z",
   "scope": 2
 }
