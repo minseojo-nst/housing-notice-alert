@@ -414,6 +414,11 @@
       "title": "2026년 2차 청년 매입임대주택 입주자 모집공고(2026. 12. 28.)",
       "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315686",
       "firstSeen": "2026-12-28"
+    },
+    "SOCO:6946": {
+      "title": "[공공임대] 2026년 3차 청년안심주택 모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6946&menuNo=400008",
+      "firstSeen": "2026-12-28"
     }
   },
   "reminded": {
@@ -598,7 +603,7 @@
     ]
   },
   "failStreak": {
-    "LH": 94,
+    "LH": 95,
     "SH": 0,
     "청년안심": 0
   },
@@ -3598,6 +3603,28 @@
         }
       ],
       "at": "2026-12-28"
+    },
+    "SOCO:6946": {
+      "period": {
+        "start": "2027-01-25",
+        "end": "2027-01-27"
+      },
+      "summary": [
+        "공급호수 : 1,609 세대 ( 신규공급 1,230 세대 , 재공급 379 세대 )",
+        "단지 및 공급호수 등 자세한 사항은 공고문을 확인하여 주시기 바랍니다 .",
+        "신청자격 : 입주자모집공고일 (2026.12.28.) 현재 19 세 이상 39 세 이하로서 무주택요건을 충족하고 계층별 소득 , 총자산 요건을 충족하는 청년 및 신혼부부"
+      ],
+      "files": [
+        {
+          "name": "모집공고문 PDF",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=198ed4f62a6348fa8f9f8166f2d46700&fileSn=1"
+        }
+      ],
+      "noticePdf": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=198ed4f62a6348fa8f9f8166f2d46700&fileSn=1",
+      "rentSnippet": "※ C,D는 신혼부부 Ⅱ유형에 한함\n\n■ 신규공급 : 1,230세대\n                                                                           임대조건\n                   공급      평면              공급                      임대보증금(천원)\n                                  신청              임대료\n        단지명        유형      유형              호수                                            월임대료\n                                  자격               구분\n                   (㎡)     (㎡)             (실)                        계약금       잔금        (원)\n                                                            계\n                                                                      (20%)    (80%)\n\n          총계                              1,230\n\n                                                   A      32,850      6,570    26,280    145,000\n                   18A    18.95   청년       78\n                                                   B      54,750     10,950    43,800    242,000\n  강변스카이타워\n 광진구 구의동 587-6\n                                                   A      58,200     11,640    46,560    257,000\n                   36A    36.76   신혼I      9\n                                                   B      97,000     19,400    77,600    428,000\n\n 20 2026년 3차 서울시 청년안심주택(공공임대) 입주자 모집공고\n",
+      "rentImage": "cache/SOCO_6946/rent.png",
+      "rentPage": 20,
+      "at": "2026-12-28"
     }
   },
   "initialized": {
@@ -3605,6 +3632,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-28T09:01:59.467Z",
+  "lastRun": "2026-12-28T11:38:00.827Z",
   "scope": 2
 }
