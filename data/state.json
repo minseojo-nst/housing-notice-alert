@@ -419,6 +419,11 @@
       "title": "[공공임대] 2026년 3차 청년안심주택 모집공고",
       "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6946&menuNo=400008",
       "firstSeen": "2026-12-28"
+    },
+    "SH:315678": {
+      "title": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 유니버설하우징협동조합)",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315678",
+      "firstSeen": "2026-12-29"
     }
   },
   "reminded": {
@@ -607,7 +612,7 @@
     ]
   },
   "failStreak": {
-    "LH": 96,
+    "LH": 97,
     "SH": 0,
     "청년안심": 0
   },
@@ -3629,6 +3634,17 @@
       "rentImage": "cache/SOCO_6946/rent.png",
       "rentPage": 20,
       "at": "2026-12-28"
+    },
+    "SH:315678": {
+      "period": null,
+      "summary": [],
+      "files": [
+        {
+          "name": "[유니버설하우징 협동조합]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261229.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315678&data_tp=A&file_seq=1"
+        }
+      ],
+      "at": "2026-12-29"
     }
   },
   "initialized": {
@@ -3636,6 +3652,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-28T19:28:40.874Z",
+  "lastRun": "2026-12-29T00:02:01.526Z",
   "scope": 2
 }
