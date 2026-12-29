@@ -424,6 +424,11 @@
       "title": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 유니버설하우징협동조합)",
       "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315678",
       "firstSeen": "2026-12-29"
+    },
+    "SH:315784": {
+      "title": "2026년 3차 청년안심주택(공공임대) 입주자 모집공고",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315784",
+      "firstSeen": "2026-12-29"
     }
   },
   "reminded": {
@@ -612,7 +617,7 @@
     ]
   },
   "failStreak": {
-    "LH": 98,
+    "LH": 99,
     "SH": 0,
     "청년안심": 0
   },
@@ -3645,6 +3650,28 @@
         }
       ],
       "at": "2026-12-29"
+    },
+    "SH:315784": {
+      "period": {
+        "start": "2027-01-25",
+        "end": "2027-01-27"
+      },
+      "summary": [
+        "공급호수 : 1,609세대 (신규공급 1,230세대, 재공급 379세대)",
+        "단지 및 공급호수 등 자세한 사항은 공고문을 확인하여 주시기 바랍니다.",
+        "신청자격 : 입주자모집공고일(2026.12.28.) 현재 19세 이상 39세 이하로서 무주택요건을 충족하고 계층별 소득, 총자산 요건을 충족하는 청년 및 신혼부부"
+      ],
+      "files": [
+        {
+          "name": "[첨부] 청년안심주택 신청 관련 부모 범위 기준(1).pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315784&data_tp=A&file_seq=1"
+        },
+        {
+          "name": "2026년 제3차 청년안심주택 공고문.pdf",
+          "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315784&data_tp=A&file_seq=3"
+        }
+      ],
+      "at": "2026-12-29"
     }
   },
   "initialized": {
@@ -3652,6 +3679,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-29T04:59:28.418Z",
+  "lastRun": "2026-12-29T09:01:54.156Z",
   "scope": 2
 }
