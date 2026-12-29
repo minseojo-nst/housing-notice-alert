@@ -605,19 +605,22 @@
     ],
     "SOCO:6953": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6949": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ],
     "SOCO:6947": [
       "end-2",
-      "start-0"
+      "start-0",
+      "end-0"
     ]
   },
   "failStreak": {
-    "LH": 99,
+    "LH": 100,
     "SH": 0,
     "청년안심": 0
   },
@@ -3679,6 +3682,6 @@
     "SH": true,
     "청년안심": true
   },
-  "lastRun": "2026-12-29T09:01:54.156Z",
+  "lastRun": "2026-12-29T16:49:39.624Z",
   "scope": 2
 }
